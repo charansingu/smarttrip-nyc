@@ -4,10 +4,31 @@ An itinerary planner for New York City that factors crowd levels into trip plann
 
 > This repository is a project showcase. SmartTrip NYC was built during a 12-week summer research practicum at University College Dublin, and the source code lives in our team repository, so it is not published here. This page documents what we built, how it works, and my contribution as front-end lead.
 
+![SmartTrip NYC explore places with crowd-aware map](screenshots/explore-places.png)
+
 ## What it does
 - Builds personalised city itineraries for New York City
 - Factors crowd awareness into planning so users can avoid peak congestion
 - Provides secure user accounts with authenticated, protected areas of the app
+- Explore places with ratings and current busyness ratings, shown on an interactive map with high/medium/low crowd markers
+- Generate a trip with AI from a short prompt, or plan manually
+- Timed itinerary view with recommended visit times based on busyness, plus Saved Places
+- Export itinerary stops to Google Maps
+- Discover trending NYC places through integrated TikTok videos
+
+## Screenshots
+
+**Explore Places — search, filters, busyness ratings and crowd markers on the map**
+![Explore places](screenshots/explore-places.png)
+
+**Generate your trip with AI**
+![AI trip generator](screenshots/ai-trip-generator.png)
+
+**Timed itinerary with recommended visit times and Google Maps export**
+![Itinerary](screenshots/itinerary.jpg)
+
+**Trending NYC places on TikTok**
+![TikTok trending places](screenshots/tiktok-trending.jpg)
 
 ## Tech stack
 - **Front end:** React, responsive UI, reusable modular components, state management
